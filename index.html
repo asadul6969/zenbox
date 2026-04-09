@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>TERABOX Viral Video Downloader</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>TERABOX Viral Video Downloader 🚀</h1>
+
+<input type="text" id="search" placeholder="Search Google or this site...">
+<button onclick="search()">Search</button>
+
+<div class="menu">
+<button onclick="showSection('fun')">Fun Time</button>
+<button onclick="showSection('tg')">TG Links</button>
+<button onclick="showSection('post')">Post System</button>
+</div>
+
+<div id="fun" class="section">
+<h2>Fun Time 😎</h2>
+<a href="https://x.com" target="_blank">X</a>
+<a href="https://facebook.com" target="_blank">Facebook</a>
+<a href="https://youtube.com" target="_blank">YouTube</a>
+</div>
+
+<div id="tg" class="section">
+<h2>TG Links 🔥</h2>
+<a href="https://x.com">X</a>
+<a href="https://instagram.com">Instagram</a>
+<a href="https://telegram.org">Telegram</a>
+<a href="https://reddit.com">Reddit</a>
+</div>
+
+<div id="post" class="section">
+<h2>Post Something ✍️</h2>
+
+<input type="text" id="title" placeholder="Post title">
+<textarea id="content" placeholder="Write something..."></textarea>
+<input type="text" id="video" placeholder="YouTube video link (optional)">
+<button onclick="addPost()">Post</button>
+
+<div id="posts"></div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
